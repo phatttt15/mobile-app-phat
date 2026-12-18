@@ -1,0 +1,23 @@
+# IDE / Editor
+.idea/
+.vscode/
+*.iml
+
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+main.py
+
+# Large binaries / installers (exceeds GitHub 100MB limit)
+doce/
+*.exe
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+*.tmp
